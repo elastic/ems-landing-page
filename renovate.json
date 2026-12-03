@@ -107,6 +107,14 @@
       ]
     },
     {
+      "description": "Ignore the partial tag the shared preset's Buildkite image manager reads from a tag such as 1783443162-x86_64 (its pattern stops at the underscore and sees 1783443162-x86). The manager in this file reads the whole tag",
+      "matchPackageNames": [
+        "docker.elastic.co/ci-agent-images/ems/**"
+      ],
+      "matchCurrentValue": "/^\\d+-x86$/",
+      "enabled": false
+    },
+    {
       "description": "Disable major version bumps for yarn resolutions",
       "matchDepTypes": [
         "resolutions"
