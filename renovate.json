@@ -98,7 +98,7 @@
       "matchPackageNames": [
         "docker.elastic.co/ci-agent-images/ems/**"
       ],
-      "versioning": "numeric",
+      "versioning": "loose",
       "minimumReleaseAge": "0 days",
       "minimumReleaseAgeBehaviour": "timestamp-optional",
       "automerge": true,
