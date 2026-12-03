@@ -2,6 +2,9 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "enabled": true,
   "minimumReleaseAge": "14 days",
+  "automergeType": "pr",
+  "automergeStrategy": "squash",
+  "platformAutomerge": false,
   "lockFileMaintenance": {
     "enabled": false
   },
@@ -61,22 +64,47 @@
       "minimumReleaseAge": "0 days"
     },
     {
-      "description": "Use numeric versioning for EMS Buildkite agent (tag is a build number, not semver); skip release age since it is an internal CI image",
-      "matchPackageNames": [
-        "docker.elastic.co/ci-agent-images/ems/buildkite-agent-node26"
+      "description": "Unattended automerge: minor and patch updates wait 14 days. @elastic/** packages are excluded: they keep their 3 day wait and a human approval",
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
       ],
-      "versioning": "numeric",
-      "minimumReleaseAge": "0 days",
-      "automerge": true
+      "matchPackageNames": [
+        "!@elastic/**"
+      ],
+      "minimumReleaseAge": "14 days",
+      "automerge": true,
+      "addLabels": [
+        "renovate-auto-approve"
+      ]
     },
     {
-      "description": "Use numeric versioning for EMS Playwright E2E image (tag is a build number, not semver); skip release age since it is an internal CI image",
-      "matchPackageNames": [
-        "docker.elastic.co/ci-agent-images/ems/playwright"
+      "description": "Unattended automerge: Docker digest updates wait 3 days when the registry reports a release timestamp. GitHub Actions digests are not matched and stay with a human approval",
+      "matchDatasources": [
+        "docker"
       ],
-      "versioning": "numeric",
+      "matchUpdateTypes": [
+        "digest"
+      ],
+      "minimumReleaseAge": "3 days",
+      "minimumReleaseAgeBehaviour": "timestamp-optional",
+      "automerge": true,
+      "addLabels": [
+        "renovate-auto-approve"
+      ]
+    },
+    {
+      "description": "EMS CI agent images (Buildkite agent, Playwright): tag is a build number, not semver, and the registry gives no release timestamp. Internal CI-only images, merged unattended",
+      "matchPackageNames": [
+        "docker.elastic.co/ci-agent-images/ems/**"
+      ],
+      "versioning": "loose",
       "minimumReleaseAge": "0 days",
-      "automerge": true
+      "minimumReleaseAgeBehaviour": "timestamp-optional",
+      "automerge": true,
+      "addLabels": [
+        "renovate-auto-approve"
+      ]
     },
     {
       "description": "Disable major version bumps for yarn resolutions",
