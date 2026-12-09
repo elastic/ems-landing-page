@@ -94,11 +94,12 @@
       ]
     },
     {
-      "description": "EMS CI agent images (Buildkite agent, Playwright): tag is a build number, not semver, and the registry gives no release timestamp. Playwright tags end in an architecture (-x86_64): docker versioning only offers tags with the same suffix, so the agent never switches architecture. Internal CI-only images, merged unattended",
+      "description": "EMS CI agent images (Buildkite agent, Playwright): tag is a build number, not semver, and the registry gives no release timestamp. Playwright tags end in an architecture (-x86_64): docker versioning only offers tags with the same suffix, so the agent never switches architecture. maxMajorIncrement is off because the build number grows by thousands between pins (and timestamp tags by millions), far past the default limit of 500, which would hide every newer tag. Internal CI-only images, merged unattended",
       "matchPackageNames": [
         "docker.elastic.co/ci-agent-images/ems/**"
       ],
       "versioning": "docker",
+      "maxMajorIncrement": 0,
       "minimumReleaseAge": "0 days",
       "minimumReleaseAgeBehaviour": "timestamp-optional",
       "automerge": true,
