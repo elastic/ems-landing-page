@@ -219,12 +219,21 @@
     chroma-js "^2.4.2"
     lodash "^4.18.1"
 
-"@elastic/eui@123.6.0":
-  version "123.6.0"
-  resolved "https://registry.yarnpkg.com/@elastic/eui/-/eui-123.6.0.tgz#bb224f1c7499a6e038aeda238295ab781ca72750"
-  integrity sha512-Xey55f/M2xFnDeeNDFRraN5olLA63pRi0lyidHRyR58nom1Eyl7vY3S6m+Oc4ybPFzuG/8BcIxOtwAAj1sFC6Q==
+"@elastic/eui-theme-common@10.3.0":
+  version "10.3.0"
+  resolved "https://registry.yarnpkg.com/@elastic/eui-theme-common/-/eui-theme-common-10.3.0.tgz#e8633b51bd6c98a122d722e74758cd1dbebd43bf"
+  integrity sha512-jUdvVTmLrT4O4n3gRaECUnP8vi4Hvihc90IuEh3Ytvcxpq9b3HGiNw3WgWaBAw9+tKV0zynGFTQlPdtlOKHuMg==
   dependencies:
-    "@elastic/eui-theme-common" "10.2.0"
+    "@types/lodash" "^4.14.202"
+    chroma-js "^2.4.2"
+    lodash "^4.18.1"
+
+"@elastic/eui@124.0.0":
+  version "124.0.0"
+  resolved "https://registry.yarnpkg.com/@elastic/eui/-/eui-124.0.0.tgz#0f996401a097f5bead42b65daa54301342afc5d4"
+  integrity sha512-H4xRlvqQuE/0ot9bEekfRwJw/tVjldiFTb9x43/CBqqSg12qsKj7/L8ylLcyzsopEbU9Xoh6QfM3nxzEaYRENg==
+  dependencies:
+    "@elastic/eui-theme-common" "10.3.0"
     "@elastic/prismjs-esql" "^4.13.0"
     "@hello-pangea/dnd" "^16.6.0"
     "@types/lodash" "^4.14.202"
