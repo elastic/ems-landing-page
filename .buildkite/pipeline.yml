@@ -13,7 +13,7 @@ steps:
       - "test-results/**/*.png"
       - "test-results/**/*.zip"
     agents:
-      image: "docker.elastic.co/ci-agent-images/ems/playwright:24460@sha256:b1f55a20cd582daba5abf6b49ebb6ca72a9a7864fc3df990b5e142626dfcbc35"
+      image: "docker.elastic.co/ci-agent-images/ems/playwright:25032@sha256:bb1f56863192a52347d5f085da0a97974e791d1e26f6391b0e08b8b895bc6f64"
       cpu: "2"
       memory: "4G"
 
