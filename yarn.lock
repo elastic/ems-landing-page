@@ -202,10 +202,10 @@
   resolved "https://registry.yarnpkg.com/@elastic/esql-definitions/-/esql-definitions-4.17.0.tgz#f29eeee3f67524e5c91c2c5d752f78e97b54644f"
   integrity sha512-nwZk0oOz70cWezq5dXJQLCo3/ut5Da76lqB5xQwzV3pF2sEUtcUGm11UmsD5ZVipLp9IKSn+gzdU4LTZfi1sLA==
 
-"@elastic/eui-theme-borealis@8.4.0":
-  version "8.4.0"
-  resolved "https://registry.yarnpkg.com/@elastic/eui-theme-borealis/-/eui-theme-borealis-8.4.0.tgz#39354faeb58716224023be03269a902e9b30170f"
-  integrity sha512-6PWQxV0dhZBOvrIikomPBRcrJ0+f7m6GnKyAT/77qMij8m84pNofuz3QERgkMVVfGlAKdzTCn4dy6zUl5uSG4Q==
+"@elastic/eui-theme-borealis@8.5.0":
+  version "8.5.0"
+  resolved "https://registry.yarnpkg.com/@elastic/eui-theme-borealis/-/eui-theme-borealis-8.5.0.tgz#7c221472795b689af6729cea6a7da21de1d3564a"
+  integrity sha512-V2r4DV74Np9L+SmybPduxW47n5+V668fOurya/F3ig6zm/STu21dUGNb7QUwoEqWmgmAgZXWSMvtoNNz1Hl5uA==
   dependencies:
     "@elastic/eui-theme-common" "10.3.0"
     chroma-js "^2.4.2"
@@ -219,10 +219,10 @@
     chroma-js "^2.4.2"
     lodash "^4.18.1"
 
-"@elastic/eui@124.0.0":
-  version "124.0.0"
-  resolved "https://registry.yarnpkg.com/@elastic/eui/-/eui-124.0.0.tgz#0f996401a097f5bead42b65daa54301342afc5d4"
-  integrity sha512-H4xRlvqQuE/0ot9bEekfRwJw/tVjldiFTb9x43/CBqqSg12qsKj7/L8ylLcyzsopEbU9Xoh6QfM3nxzEaYRENg==
+"@elastic/eui@124.1.0":
+  version "124.1.0"
+  resolved "https://registry.yarnpkg.com/@elastic/eui/-/eui-124.1.0.tgz#f567bc805ffd61cde2ba8da707f3701909347114"
+  integrity sha512-TrwDs+wb+8cvFZgkNwIoOsuJL3ajvffVdYNGypZqQ6+TmyicttcS/b0oOCu906+eJ4Zx9b0fuC4/ReTTvAIIPw==
   dependencies:
     "@elastic/eui-theme-common" "10.3.0"
     "@elastic/prismjs-esql" "^4.13.0"
