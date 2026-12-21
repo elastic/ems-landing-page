@@ -722,40 +722,40 @@
   resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.1.2.tgz#938f93995261db0ba95104e81a6e3524b6eb5697"
   integrity sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==
 
-"@turf/bbox@7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@turf/bbox/-/bbox-7.4.0.tgz#29a3d64231741e323d63009bc50f1fc2b827e8be"
-  integrity sha512-yOX9lALc2GmjYUIE99+nRj7eZA7eDtx7Ixu/hrgIo+YqHvL1reaPVTC9rQWMHMm0pH0/WHjzk8uOpAHjptrudQ==
+"@turf/bbox@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/bbox/-/bbox-7.5.1.tgz#e0b2ab7e7e7ef70f3dc7e98c80876b6d8769f861"
+  integrity sha512-sueTEkqIuNlMArMnYkuStZ+tMidc1rQqB4utIo+CwD9lqJ+wvNAzmuy3YQndqWELnZsP7QKqvU1kpVSJ9tA4xA==
   dependencies:
-    "@turf/helpers" "7.4.0"
-    "@turf/meta" "7.4.0"
+    "@turf/helpers" "7.5.1"
+    "@turf/meta" "7.5.1"
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
-"@turf/center@7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@turf/center/-/center-7.4.0.tgz#a87c87ce3332f80c836e6d4c9d6fe5f0920f50cb"
-  integrity sha512-JVuTaIdnQtmTV8eQfVxqza1okKiaFzgVeIA6Xoy/u6aBMxg2+oBpS6GcHZkEqR8OapPWValB1AYYqimUSiyOXw==
+"@turf/center@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/center/-/center-7.5.1.tgz#08042c0faf1c7b39767d2f11d71a4ea3b284e4bd"
+  integrity sha512-/sgs+ZgHltOJNO1UvMQjlKKmdP5LtJXBno21zOaBwKZn5+5TqGbWyJ8snDXdwNT9I3NyUFx+ETPehkbIQIWYJw==
   dependencies:
-    "@turf/bbox" "7.4.0"
-    "@turf/helpers" "7.4.0"
+    "@turf/bbox" "7.5.1"
+    "@turf/helpers" "7.5.1"
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
-"@turf/helpers@7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@turf/helpers/-/helpers-7.4.0.tgz#5589f04812ac95f8985e9396db01d9e70f4a35d5"
-  integrity sha512-7PAwLZqOdRzTI5g9bHvUwlloAXPDH/mlajtryk0tw4ZwGMtmXsAyF4QundsAMfy4u48Fyd3AUqMXY0SMxqJGWg==
+"@turf/helpers@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/helpers/-/helpers-7.5.1.tgz#a6474e6160c666c36ef4f45bc3b7e8b52713bc7c"
+  integrity sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==
   dependencies:
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
-"@turf/meta@7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@turf/meta/-/meta-7.4.0.tgz#99c3b3af4c2e5a7ef0b4f99c9f42120e82a91e62"
-  integrity sha512-3cLUvlEyDuSnMSzrjhaLAEiYR8xhbfWyTVQlrlEw40xL81d4KF4PqUWbjTXKpXZStdYbet2GCurl79KMypNw6g==
+"@turf/meta@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/meta/-/meta-7.5.1.tgz#27f04c40591dc642fa37db78e86d81a3b56e3f67"
+  integrity sha512-yx99toFmfcnE8QR6hPHY5PD8h2dPjZnljbWSxqPqeH/lB3lyGPVDtMLCxAkVk2j0nhktPJkszQinti5T6A2fMg==
   dependencies:
-    "@turf/helpers" "7.4.0"
+    "@turf/helpers" "7.5.1"
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
