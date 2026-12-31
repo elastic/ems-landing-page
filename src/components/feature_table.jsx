@@ -19,6 +19,35 @@ export class FeatureTable extends Component {
       currentFilter: ''
     };
 
+    this._downloadFile = async (event) => {
+      // The file is on another origin, so the `download` attribute alone is ignored
+      // and the browser opens the JSON in a new tab. Fetch the file and save it
+      // from a local object URL instead. If that fails, open the file as before.
+      event.preventDefault();
+      const url = this.props.config.getFormatOfTypeUrl('geojson');
+      this.setState({ downloading: true });
+      try {
+        const response = await fetch(url);
+        if (!response.ok) {
+          throw new Error(`Unable to download ${url}: ${response.status}`);
+        }
+        const blob = await response.blob();
+        const objectUrl = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = objectUrl;
+        link.download = new URL(url, window.location.href).pathname.split('/').pop();
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+      } catch (error) {
+        console.error(error);
+        window.open(url, '_blank', 'noopener');
+      } finally {
+        this.setState({ downloading: false });
+      }
+    };
+
     this._changeFilter = (query) => {
       this.setState({
         currentFilter: query.queryText
@@ -92,7 +121,11 @@ export class FeatureTable extends Component {
       humanReadableFormat = format;
     }
     return (
-      <EuiButton href={this.props.config.getFormatOfTypeUrl('geojson')} target="_">
+      <EuiButton
+        href={this.props.config.getFormatOfTypeUrl('geojson')}
+        onClick={this._downloadFile}
+        isLoading={this.state.downloading}
+      >
         Download {humanReadableFormat}
       </EuiButton>
     );
