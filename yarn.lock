@@ -631,10 +631,10 @@
     quickselect "^3.0.0"
     tinyqueue "^3.0.0"
 
-"@maplibre/maplibre-gl-style-spec@^27.0.0":
-  version "27.6.0"
-  resolved "https://registry.yarnpkg.com/@maplibre/maplibre-gl-style-spec/-/maplibre-gl-style-spec-27.6.0.tgz#b42ce829a3554c800fdb657ffca0705735900876"
-  integrity sha512-7hmM15WNG8Gyz16XGQQ2lGl6TO7RSXcqoy7FhpexzFNGgpa53/N9hgMh21QtPeiJZUd8ZwotHoKPEliD172vKw==
+"@maplibre/maplibre-gl-style-spec@^27.6.0":
+  version "27.7.0"
+  resolved "https://registry.yarnpkg.com/@maplibre/maplibre-gl-style-spec/-/maplibre-gl-style-spec-27.7.0.tgz#96fa97b069d152de54bc37855b86b77c654ccbb2"
+  integrity sha512-RzPpbOPGxU1pycKYMDxnw+zY1SwqMi7Se2eJ07zxjE/xBg4xPktxdva3NdFBBqQVWE/RiMq2e2R/Avi8MbpDWg==
   dependencies:
     "@mapbox/jsonlint-lines-primitives" "^2.0.3"
     "@mapbox/unitbezier" "^1.0.0"
@@ -650,7 +650,7 @@
   dependencies:
     "@mapbox/point-geometry" "^1.1.0"
 
-"@maplibre/mlt@^1.4.0":
+"@maplibre/mlt@^1.6.0":
   version "1.6.1"
   resolved "https://registry.yarnpkg.com/@maplibre/mlt/-/mlt-1.6.1.tgz#97b7935da98cbffa326f6d38956ef17442cb5087"
   integrity sha512-694WeDCy2pqlrbgY6wjNLz+IUzkgOUi/2xfDhoXWXTMciiSPBS+Q7g/KNZpNwg1pJlJe12dMQ9IWMHiPugRb8g==
@@ -666,14 +666,14 @@
     "@types/geojson" "^7946.0.16"
     pbf "^5.1.0"
 
-"@maplibre/vt-pbf@^4.3.3":
-  version "4.3.3"
-  resolved "https://registry.yarnpkg.com/@maplibre/vt-pbf/-/vt-pbf-4.3.3.tgz#141f7cef627284eb1c953d872dfeac7a27f3484e"
-  integrity sha512-dEe5XUd64RQbxNxy2OzIkJnwNDWjVmSXjCd0A7zLirm7QJ/WWbmtDFIkfsiM4yt1cplqzG6oSivRYeWx1SM1yg==
+"@maplibre/vt-pbf@^4.3.5":
+  version "4.3.5"
+  resolved "https://registry.yarnpkg.com/@maplibre/vt-pbf/-/vt-pbf-4.3.5.tgz#08460c0a5667855d3266ead4a5b672f275af26a5"
+  integrity sha512-2loiHy9DHRxNihvx59J1S8xl2xf75DztBQjkrWeBiO7sv7yP0i8CrPH9zN/x594APWnQMxWe7dnmJaG8MeeXvA==
   dependencies:
     "@mapbox/point-geometry" "^1.1.0"
     "@types/geojson" "^7946.0.16"
-    pbf "^5.1.2"
+    pbf "^5.2.1"
 
 "@oxc-project/types@0.163.0", "@oxc-project/types@=0.163.0":
   version "0.163.0"
@@ -3094,19 +3094,19 @@ lru-cache@^10.4.3:
   resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-10.4.3.tgz#410fc8a17b70e598013df257c2446b7f3383f119"
   integrity sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==
 
-maplibre-gl@6.22.0:
-  version "6.22.0"
-  resolved "https://registry.yarnpkg.com/maplibre-gl/-/maplibre-gl-6.22.0.tgz#178ead1a32db1d91dea4992429e3d660bb5cb31e"
-  integrity sha512-lJvy2ribYNUFdCkhbQd2O4vxIFXMidCwvmGb9t8YVoghX9OEjjr4aerE55heC0QbjkQ7Ajby2U7zjBj4jcxCNg==
+maplibre-gl@6.23.0:
+  version "6.23.0"
+  resolved "https://registry.yarnpkg.com/maplibre-gl/-/maplibre-gl-6.23.0.tgz#807565d7e488c9c89a7b06806e2bf925ae2fc982"
+  integrity sha512-/kOeMwJjW2AcxMjN6N2ygvE2XtsesllucSF+SdWKwX6s4eqVKYWCvin4auSTckbzcUuJ4EqJjv/194duoxFtLw==
   dependencies:
     "@mapbox/point-geometry" "^1.1.0"
     "@mapbox/tiny-sdf" "^2.3.0"
     "@mapbox/unitbezier" "^1.0.0"
     "@mapbox/vector-tile" "^3.0.0"
     "@maplibre/geojson-vt" "^7.0.1"
-    "@maplibre/maplibre-gl-style-spec" "^27.0.0"
-    "@maplibre/mlt" "^1.4.0"
-    "@maplibre/vt-pbf" "^4.3.3"
+    "@maplibre/maplibre-gl-style-spec" "^27.6.0"
+    "@maplibre/mlt" "^1.6.0"
+    "@maplibre/vt-pbf" "^4.3.5"
     "@types/geojson" "^7946.0.16"
     bidi-js "^1.1.0"
     earcut "^3.2.4"
@@ -3115,7 +3115,6 @@ maplibre-gl@6.22.0:
     murmurhash-js "^1.0.0"
     pbf "^5.2.1"
     potpack "^2.1.0"
-    quickselect "^3.0.0"
     tinyqueue "^3.0.0"
     zustand "^5.1.0"
 
